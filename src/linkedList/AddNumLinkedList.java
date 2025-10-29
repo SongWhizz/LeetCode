@@ -1,6 +1,6 @@
 package linkedList;
 
-import com.sun.org.apache.bcel.internal.generic.ARETURN;
+
 
 public class AddNumLinkedList {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {

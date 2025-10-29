@@ -3,8 +3,8 @@ package linkedList;
 public class RemoveNthNode {
     public ListNode removeNthFromEnd(ListNode head, int n) {
         ListNode list = new ListNode(0, head);
-        ListNode left = list;
-        ListNode right = list;
+        ListNode left = head;
+        ListNode right = head;
         while (n-- > 0){
             right = right.next;
         }
